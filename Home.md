@@ -1,4 +1,6 @@
-# Indicaciones Previas #
+# Flujo de trabajo de GIT para proyecto "MM100922-DevOps-QR" #
+
+## Indicaciones Previas
 
 Tenemos por defecto una rama remota main (rama principal) que se utilizará para mantener una versión estable del sistema, por lo que no se trabajará directamente en la rama remota main.
 
